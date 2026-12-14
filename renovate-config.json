@@ -10,7 +10,7 @@
   "schedule": ["before 5am"],
   "prConcurrentLimit": 10,
   "prHourlyLimit": 0,
-  "rebaseWhen": "conflicted",
+  "rebaseWhen": "behind-base-branch",
   "automerge": true,
   "reviewers": ["team:automatic-pr-reviewers"],
   "packageRules": [
