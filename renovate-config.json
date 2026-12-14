@@ -11,7 +11,7 @@
   "prConcurrentLimit": 10,
   "prHourlyLimit": 0,
   "rebaseWhen": "conflicted",
-  "automerge": false,
+  "automerge": true,
   "reviewers": ["team:automatic-pr-reviewers"],
   "packageRules": [
     {
